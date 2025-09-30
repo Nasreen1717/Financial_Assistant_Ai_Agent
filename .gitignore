@@ -1,0 +1,73 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments (repo-level)
+/venv/
+/.venv/
+/env/
+/ENV/
+
+# Python packaging
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+*.whl
+
+# dotenv / secrets
+.env
+.env.* 
+
+# Python test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and databases
+*.log
+logs/
+*.sqlite3
+*.db
+
+# Cache & temp
+.cache/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Optional - node if used in any subproject
+node_modules/
+
+# Git itself
+*.orig
+
+# Optional: ignore secrets/config files you never want in git
+credentials.json
+config.json
